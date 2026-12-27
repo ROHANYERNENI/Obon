@@ -88,7 +88,7 @@ Phones show a handheld console layout with a 4:3 screen. Hold the phone upright.
 
 | Title             | Gameplay                                   |
 | ----------------- | ------------------------------------------ |
-| ![Title screen]() | ![Gameplay](docs/screenshots/gameplay.png) |
+| ![Title screen](https://github.com/ROHANYERNENI/Obon/blob/5b8c9526ded3c3d3c3ed38fd29e8af96d1d82b64/pictures/WhatsApp%20Image%202026-12-27%20at%2019.37.19.jpeg) | ![Gameplay](docs/screenshots/gameplay.png) |
 
 | Phone layout                                | Ending                                 |
 | ------------------------------------------- | -------------------------------------- |
