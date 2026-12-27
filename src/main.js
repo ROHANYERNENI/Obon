@@ -21,12 +21,6 @@ let index = 0,
   memories = [],
   name = "",
   world = createWorld(0, 0);
-try {
-  name = localStorage.getItem("lantern-name") || "";
-} catch {
-  /* storage is optional */
-}
-
 canvas.addEventListener("pointerdown", (e) => {
   const r = canvas.getBoundingClientRect();
   tapY = ((e.clientY - r.top) * C.H) / r.height;
@@ -102,17 +96,8 @@ function update(dt) {
   } else if (mode === "greet") {
     if (ok) since = (Math.floor(since / 3) + 1) * 3;
     if (since >= GREETING.length * 3) {
-      go("name");
-      askName((written) => {
-        name = written;
-        try {
-          localStorage.setItem("lantern-name", name);
-        } catch {
-          /* optional */
-        }
-        back = "intro";
-        go("howto");
-      });
+      back = "intro";
+      go("howto");
     }
   } else if (mode === "howto" && ok) go(back);
   else if (mode === "credits" && ok) {
