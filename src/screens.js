@@ -2,12 +2,7 @@
 import { C } from "./config.js";
 import { LEVELS } from "./levels.js";
 
-export const GREETING = [
-  "Tonight is the last night of Obon.",
-  "Your ancestors came home to visit.",
-  "Now the river will carry them back.",
-  "Light their way.",
-];
+export const GREETING = ["Tonight is the last night of Obon."];
 const DANGERS = [
   "Keep lanterns off the banks.",
   "Rocks and reeds crowd the river.",

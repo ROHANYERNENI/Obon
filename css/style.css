@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #17132b;
+  color: #e8d9b0;
+  font-family: monospace;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: none;
+}
+/* Laptop: the game sits in the middle of the window. */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+canvas {
+  display: block;
+  image-rendering: pixelated;
+}
+#pad {
+  display: none;
+}
+
+/* Phone: the whole page becomes a handheld console. */
+@media (hover: none) and (pointer: coarse) {
+  body {
+    background: #c4c4c8;
+    justify-content: flex-start;
+    min-height: 100dvh;
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  }
+  #help {
+    display: none;
+  }
+  #bezel {
+    width: min(100% - 16px, 56dvh);
+    margin-top: 8px;
+    padding: 8px;
+    background: #3b3b40;
+    border-radius: 10px;
+  }
+  canvas {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+  }
+  #pad {
+    display: block;
+    position: relative;
+    width: min(100%, 430px);
+    height: 300px;
+  }
+  #brand {
+    text-align: center;
+    margin-top: 10px;
+    font: italic 900 22px sans-serif;
+    color: #1f3f85;
+  }
+  button {
+    border: 0;
+    font: bold 14px sans-serif;
+    color: #1f3f85;
+    touch-action: none;
+  }
+  #dpad {
+    position: absolute;
+    left: 7%;
+    top: 66px;
+    width: 138px;
+    height: 138px;
+  }
+  #dpad::before,
+  #dpad::after {
+    content: "";
+    position: absolute;
+    background: #2b2b2e;
+    border-radius: 8px;
+    box-shadow: 0 3px 4px #0006;
+  }
+  #dpad::before {
+    left: 46px;
+    width: 46px;
+    height: 138px;
+  }
+  #dpad::after {
+    top: 46px;
+    height: 46px;
+    width: 138px;
+  }
+  #a,
+  #b {
+    position: absolute;
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    background: #8c2f5c;
+    color: #f3d9e6;
+    box-shadow: 0 4px 5px #0006;
+  }
+  #a {
+    right: 6%;
+    top: 74px;
+  }
+  #b {
+    right: calc(6% + 82px);
+    top: 118px;
+  }
+  #a:active,
+  #b:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 2px #0006;
+  }
+  #menu {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 36px;
+  }
+  #menu button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    background: none;
+    min-width: 72px;
+    min-height: 48px;
+    transform: rotate(-24deg);
+  }
+  #menu i {
+    width: 52px;
+    height: 15px;
+    border-radius: 9px;
+    background: #55555b;
+    box-shadow: 0 2px 3px #0006;
+  }
+}
