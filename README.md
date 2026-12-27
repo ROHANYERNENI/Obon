@@ -88,11 +88,11 @@ Phones show a handheld console layout with a 4:3 screen. Hold the phone upright.
 
 | Title             | Gameplay                                   |
 | ----------------- | ------------------------------------------ |
-| ![Title screen](https://github.com/ROHANYERNENI/Obon/blob/5b8c9526ded3c3d3c3ed38fd29e8af96d1d82b64/pictures/WhatsApp%20Image%202026-12-27%20at%2019.37.19.jpeg) | ![Gameplay](docs/screenshots/gameplay.png) |
+| ![Title screen]((https://github.com/ROHANYERNENI/Obon/blob/ca6e52fb2d0086b89dd8622bd45c711b0aa5cd26/pictures/Screenshot%202026-12-27%20at%207.21.02%E2%80%AFPM.png)) | ![Gameplay](https://github.com/ROHANYERNENI/Obon/blob/ca6e52fb2d0086b89dd8622bd45c711b0aa5cd26/pictures/Screenshot%202026-12-27%20at%207.23.06%E2%80%AFPM.png) |
 
 | Phone layout                                | Ending                                 |
 | ------------------------------------------- | -------------------------------------- |
-| ![Phone layout](docs/screenshots/phone.png) | ![Ending](docs/screenshots/ending.png) |
+| ![Phone layout]([docs/screenshots/phone.png](https://github.com/ROHANYERNENI/Obon/blob/5b8c9526ded3c3d3c3ed38fd29e8af96d1d82b64/pictures/WhatsApp%20Image%202026-12-27%20at%2019.37.19.jpeg)) | ![Ending]((https://github.com/ROHANYERNENI/Obon/blob/ca6e52fb2d0086b89dd8622bd45c711b0aa5cd26/pictures/Pasted%202026-12-27%20at%207.41.00%20PM.tiff)) |
 
 ## Technology
 
