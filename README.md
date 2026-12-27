@@ -2,7 +2,7 @@
 
 A 2D pixel art river game about the last night of Obon. You row a small boat and guide paper lanterns past city banks, rocks and bridges to the sea, so ancestral spirits can return to their world.
 
-**Play it here:** `https://theobon.vercel.app`
+**Play it here:** [https://theobon.vercel.app](https://theobon.vercel.app)
 
 ## Contents
 
