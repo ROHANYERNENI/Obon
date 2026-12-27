@@ -15,7 +15,6 @@ A 2D pixel art river game about the last night of Obon. You row a small boat and
 - [Architecture](#architecture)
 - [Setup](#setup)
 - [Credits](#credits)
-- [License](#license)
 
 ## Overview
 
