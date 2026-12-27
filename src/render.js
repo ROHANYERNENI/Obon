@@ -112,6 +112,7 @@ export function createRenderer(canvas) {
   }
 
   return {
+    g, box, glow, lantern,
     draw(world, input, t) {
       scenery(world, t);
       const cam = world.cam;
@@ -165,12 +166,5 @@ export function createRenderer(canvas) {
       if (gust) text(gust > 0 ? 'wind ▶▶' : '◀◀ wind', 34, '#fff1a8');
       if (world.messageTime > 0) { box('#0b0a18cc', 0, C.H - 22, C.W, 13); text(world.message, C.H - 13); }
     },
-    screen(lines, carried, t) {
-      box('#0b0a18', 0, 0, C.W, C.H);
-      glow(190, 36, 30, '190,210,255'); box('#e8ecff', 184, 30, 12, 12);
-      box('#101c3a', 0, 200, C.W, 120);
-      for (let i = 0; i < Math.max(5, carried); i++) lantern((i * 47 + t * 10) % (C.W + 20) - 10, 215 + (i * 29) % 90, 100, t);
-      lines.forEach((s, i) => text(s, 70 + i * 22, i ? '#f6e7c1' : '#f2a24a', i ? 9 : 17));
-    }
   };
 }
