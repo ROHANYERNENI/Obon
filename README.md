@@ -160,14 +160,10 @@ Open `http://localhost:8000`. Opening `index.html` directly will not work, becau
 | Asset                                                                                                                   | Use                           |
 | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
 | [Pixel Boats, Top Down by MinZinn](https://minzinn.itch.io/pixel-boats-top-down-game-assets-32x32-64x64-pixel-art-free) | Boat                          |
-| FL Houses Demo v1.0 (`ADD_AUTHOR_AND_LINK`)                                                                             | Houses                        |
-| JapanProps-02 (`ADD_AUTHOR_AND_LINK`)                                                                                   | Torii, shrine pieces, banners |
-| Tiny RPG Character Asset Pack 01 v2.0 (`ADD_AUTHOR_AND_LINK`)                                                           | Villagers                     |
+| FL Houses Demo v1.0                                                                                                     | Houses                        |
+| JapanProps-02                                                                                                           | Torii, shrine pieces, banners |
+| Tiny RPG Character Asset Pack 01 v2.0                                                                                   | Villagers                     |
 
 Some sprites are cropped, resized or tinted for the night setting. Lanterns, river and weather are drawn in code.
 
 AI tools, including Claude, helped with design, code and documentation.
-
-## License
-
-The source code is released under the MIT License. See [LICENSE](LICENSE). Third-party art stays under its creators’ terms and is not covered by the MIT License.
