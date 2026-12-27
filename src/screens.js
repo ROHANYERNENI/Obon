@@ -56,8 +56,8 @@ export function createScreens({ g, box, glow, lantern }) {
         g.drawImage(torii, 65, 108);
         g.globalAlpha = 1;
       }
-      text("THE LAST LANTERN", 72, "#f2a24a", 18);
-      text("灯籠流し", 94, "#f6e7c1", 12);
+      text("OBON", 72, "#f2a24a", 18);
+      text("お盆", 94, "#f6e7c1", 12);
     },
     greet(t, line) {
       night(t, 3);
