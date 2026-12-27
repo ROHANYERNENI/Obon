@@ -86,9 +86,9 @@ Phones show a handheld console layout with a 4:3 screen. Hold the phone upright.
 
 ## Screenshots
 
-| Title                                                                                                | Gameplay                                                                                         |
-| ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| ![Title screen](/Users/rohanyerneni/Downloads/obon/pictures/Screenshot 2026-12-27 at 7.21.02 PM.png) | ![Gameplay](/Users/rohanyerneni/Downloads/obon/pictures/Screenshot 2026-12-27 at 7.23.06 PM.png) |
+| Title                                       | Gameplay                                   |
+| ------------------------------------------- | ------------------------------------------ |
+| ![Title screen](docs/screenshots/title.png) | ![Gameplay](docs/screenshots/gameplay.png) |
 
 | Phone layout                                | Ending                                 |
 | ------------------------------------------- | -------------------------------------- |
